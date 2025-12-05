@@ -36,8 +36,8 @@ futures = { version = "0.3.21", default-features = false }
 log = "0.4.17"
 tracing-mock = { path = "../tracing-mock" }
 
-[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
-wasm-bindgen-test = "0.3.38"
+# [target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+# wasm-bindgen-test = "0.3.38"
 
 [features]
 default = ["std", "attributes"]
